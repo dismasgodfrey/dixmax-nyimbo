@@ -3,23 +3,25 @@
     "jina": "Mwokozi",
     "msanii": "Paul Clement",
     "kundi": "Tulivu",
+    "picha": "paul.jpg",
     "mp3": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/refs/heads/main/Paul_Clement_-_Mwokozi___Official_Video__(128k).mp3",
     "mp4": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/refs/heads/main/Paul_Clement_-_Mwokozi___Official_Video__(144p).mp4",
-    "picha": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/main/paul.jpg"
+    "audio": [{"ubora": "128K MP3", "url": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/refs/heads/main/Paul_Clement_-_Mwokozi___Official_Video__(128k).mp3"}],
+    "video": [{"ubora": "144p MP4", "url": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/refs/heads/main/Paul_Clement_-_Mwokozi___Official_Video__(144p).mp4"}]
   },
   {
     "jina": "Bado Naishi",
     "msanii": "Paul Clement",
     "kundi": "Tulivu",
-    "mp3": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/main/Paul%20Clement%20-%20Bado%20naishi.mp3",
-    "mp4": ""
-    },
-    {
+    "mp3": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/refs/heads/main/Paul%20Clement%20-%20Bado%20naishi.mp3",
+    "audio": [{"ubora": "MP3", "url": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/refs/heads/main/Paul%20Clement%20-%20Bado%20naishi.mp3"}]
+  },
+  {
     "jina": "Unaweza",
     "msanii": "Paul Clement ft Jaque Gachiri",
     "kundi": "Tulivu",
-    "mp3": "",
+    "picha": "Unaweza.jpg",
     "mp4": "https://github.com/dismasgodfrey/dixmax-nyimbo/releases/download/V1/Paul_Clement_ft_Jaque_Gachiri_-_Unaweza___Nataka._takasika_____Official_Video.144p.mp4",
-    "picha": "https://github.com/dismasgodfrey/dixmax-nyimbo/raw/main/Unaweza.jpg"
+    "video": [{"ubora": "144p MP4", "ukubwa": "29.5 MB", "url": "LINK_YA_UNAWEZA"}]
   }
 ]
